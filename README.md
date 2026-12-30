@@ -1,33 +1,34 @@
-# Smart-Agriculture-Robot-Leaf-Disease-Detection-Precision-Pesticide-Spraying-using-TinyML
-I'm excited to showcase an engineering project that combines Artificial Intelligence, TinyML, Embedded Systems, and Robotics to address real-world agricultural challenges!
+# Hi, I'm S.SERAN 👋
 
-🌾 **Project Overview:**
+ # Mechatronics Engineering Student
 
-This project focuses on developing an intelligent agricultural robot capable of detecting plant leaf diseases using TinyML-based image classification and performing targeted pesticide spraying.
+I'm passionate about Robotics, Embedded Systems,
+Automation and Mechanical Design.
 
-⚙️ **Key Features:**
-- 🍃 TinyML-based leaf disease detection.
-- 📷 Camera-based image capturing and classification.
-- 🤖 Mobile robotic platform.
-- 🎯 Precision pesticide spraying based on disease detection.
-- 🔌 ESP32-based embedded control.
-- 🌱 Sensor integration for smart agricultural applications.
-
-🛠️ **Technologies Used:**
-- TinyML
+### 🛠️ Technical Skills
+- Python
+- Embedded C
 - ESP32
+- Arduino
+- PLC 
+- SolidWorks
+- 3D Experience
+- Solid Edge
+- TinyML 
+
+### 🚀 Projects
+- Smart Agriculture Robot
+- Smart Soil Health Monitoring System
+- Predictive Maintenance system
+
+
+### 🎯 Career Interests
+- Robotics & Automation
 - Embedded Systems
-- Machine Learning
-- Robotics and Automation
-- Camera-based Image Processing
-- Sensor and Motor Control
+- Mechanical Design
+- Industrial Automation
 
-💡 **Key Learnings:**
-
-Gained practical experience in integrating TinyML with embedded hardware, robotic control, image classification, and automation for smart agriculture.
-
-🎯 **Goal:**
-
-To explore intelligent and sustainable agricultural solutions through AI-powered robotics and precision farming.
-
+### 📫 Connect with me
+- LinkedIn: https://www.linkedin.com/in/seran-s
+- Email: seranmugilan@gmail.com
 #TinyML #SmartAgriculture #Robotics #ESP32 #EmbeddedSystems #MachineLearning #PrecisionAgriculture #Mechatronics
